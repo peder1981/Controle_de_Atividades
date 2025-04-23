@@ -44,6 +44,8 @@ A aplicação possui uma interface minimalista e intuitiva, dividida em:
 - **Segurança**: bcryptjs para hash de senhas
 - **Chart.js**: Geração de gráficos estatísticos
 - **Font Awesome**: Ícones e elementos visuais
+- **SheetJS (xlsx)**: Exportação para XLSX
+- **jsPDF & jsPDF-AutoTable**: Geração de PDF de tickets
 - **CORS**: Gerenciamento de requisições cross-origin
 
 ## 🚀 Como Executar
@@ -56,8 +58,8 @@ A aplicação possui uma interface minimalista e intuitiva, dividida em:
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/seu-usuario/controle-de-atividades.git
-   cd controle-de-atividades
+   git clone https://github.com/peder1981/Controle_de_Atividades.git
+   cd Controle_de_Atividades
    ```
 
 2. Instale as dependências:
@@ -108,7 +110,7 @@ Antes de fazer commit para o GitHub, certifique-se de:
 Organize seus commits de forma lógica:
 ```bash
 git add .
-git commit -m "Versão 2.2.0: Adicionados dashboards de tempo médio e melhorias"
+git commit -m "Versão 2.2.0: Exportação de tickets para CSV, XLSX e PDF"
 git push origin main
 ```
 
@@ -129,7 +131,7 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 ## 📊 Estrutura do Projeto
 
 ```
-controle-de-atividades/
+Controle_de_Atividades/
 ├── css/
 │   └── styles.css
 ├── js/
