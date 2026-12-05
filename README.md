@@ -2,7 +2,7 @@
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4%EF%B8%8F-blue?style=for-the-badge)](https://github.com/sponsors/peder1981)
 ![Versão](https://img.shields.io/badge/versão-2.2.0-blue)
-![Licença](https://img.shields.io/badge/licença-MIT-green)
+![Licença](https://img.shields.io/badge/licença-AGPLv3-green)
 
 Uma aplicação web para gerenciamento de tickets e tarefas com armazenamento em banco de dados SQLite. Ideal para organização pessoal com persistência de dados.
 
@@ -126,7 +126,7 @@ Contribuições são bem-vindas! Para contribuir:
 
 ## 📝 Licença
 
-Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+Este projeto está sob a licença GNU AGPLv3. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
 
 ## 📊 Estrutura do Projeto
 
